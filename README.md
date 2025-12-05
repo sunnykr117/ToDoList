@@ -1,16 +1,67 @@
-# todolist
+TodoList App (Flutter + Firebase)
 
-A new Flutter project.
+This is a simple and efficient TodoList application built using Flutter and Firebase.
+It supports real-time task management with Firebase Authentication and Cloud Firestore for data storage.
 
-## Getting Started
+Features:-
+* User authentication (sign-in and sign-up)
+* Add, edit, and delete tasks
+* Mark tasks as completed
+* Firebase-backed real-time updates
+* Clean UI built with Flutter
+* Cross-platform support (Android, iOS, Web, Desktop)
+  
+Tech Stack:-
+* Frontend: Flutter (Dart)
+* Backend: Firebase
+* State Management: Provider / Riverpod (if applicable)
+* Database: Cloud Firestore
 
-This project is a starting point for a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
+Project Structure:-
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+todolist/
+│
+├── lib/
+│   ├── main.dart
+│   ├── pages/
+│   ├── models/
+│   └── services/
+│
+├── android/
+├── ios/
+├── web/
+└── README.md
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Firebase Configuration
+Firebase configuration files are intentionally excluded from this repository for security purposes:
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+
+To run this project locally:
+* Create a Firebase project.
+* Enable Firebase Authentication and Firestore Database.
+* Add your Android and iOS apps to Firebase.
+* Download the required config files and place them in:
+* android/app/google-services.json
+* ios/Runner/GoogleService-Info.plist
+
+
+Getting Started:-
+
+Prerequisites:-
+* Flutter SDK installed
+* Firebase CLI (optional)
+* Dart enabled editor (VS Code or Android Studio)
+* Installation
+* Clone the repository
+* Install dependencies:
+* flutter pub get
+* Run the project:
+* flutter run
+* Build and Release
+
+  
+To generate a release build:-
+flutter build apk
+flutter build ios
